@@ -36,7 +36,7 @@
     "html-minifier-terser": "^7.2.0",
     "js-yaml": "^4.1.1",
     "lodash": "^4.17.4",
-    "minimatch": "^10.2.2",
+    "minimatch": "^11.0.1",
     "pug": "^3.0.1",
     "shelljs": "^0.10.0",
     "chokidar": "^5.0.0",
